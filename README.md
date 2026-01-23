@@ -1,8 +1,8 @@
-# Hi there, I'm Kanta!
+# Hi there, I'm Kanta!😊
 
 I’m a Computer Science student at the University of Hawaii at Manoa, specializing in **Data Science**.
 
-- 🧠 **Currently focused on:** Machine Learning and Computer Vision.
+- 🧪 **Currently focused on:** Machine Learning and Computer Vision.
 - ⚡ **HPC & Infrastructure:** Managing distributed jobs and data-intensive tasks using Slurm.
 - 🛠️ **Core Stack:** Python, Machine Learning frameworks, and Linux environments.
 
@@ -19,18 +19,21 @@ I’m a Computer Science student at the University of Hawaii at Manoa, specializ
 
 ---
 
-### 👁️ Upcoming Vision Project
-*(Placeholder: Something cool involving Computer Vision goes here!)*
+### 👁️ Upcoming Project
+*(Some Project)*
 
 ---
 
-### 📊 GitHub Stats
+<details>
+<summary>📊 <b>Click to view my GitHub Stats</b></summary>
+<br/>
 
 ![Kanta's GitHub stats](https://github-readme-stats.vercel.app/api?username=KantaS12&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KantaS12&layout=compact&theme=radical)
+
+</details>
 
 ---
 
 ### 📫 Connect with me:
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanta-saito/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=google-chrome&logoColor=white)](https://KantaS12.github.io)
