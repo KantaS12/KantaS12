@@ -1,39 +1,49 @@
-# Hi there, I'm Kanta!😊
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Pacific waves breaking over volcanic lava rock in Hawaiʻi" width="100%" />
+</p>
 
-I’m a Computer Science student at the University of Hawaii at Manoa, specializing in **Data Science**.
+# Hi, I'm Kanta Saito
 
-- 🧪 **Currently focused on:** Machine Learning and Computer Vision.
-- ⚡ **HPC & Infrastructure:** Managing distributed jobs and data-intensive tasks using Slurm.
-- 🛠️ **Core Stack:** Python, Machine Learning frameworks, and Linux environments.
+Computer Science student (**B.S. / M.S. BAM**) at the **University of Hawaiʻi at Mānoa**. I write **Python** almost daily—working on **machine learning**, **computer vision**, and **robotics**—and run large-scale experiments on **Slurm** HPC clusters.
 
----
-
-### 🛠️ What I'm Learning
-
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) |
-| **ML / Data Science** | ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) |
-| **Infrastructure** | ![Slurm](https://img.shields.io/badge/Slurm-004A81?style=for-the-badge&logo=slurm&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) |
-| **Computer Vision** | ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) |
+<p>
+  <a href="https://kantasaito.com"><img src="https://img.shields.io/badge/kantasaito.com-163a5f?style=for-the-badge&logo=safari&logoColor=white" alt="kantasaito.com" /></a>
+  <a href="https://www.linkedin.com/in/kanta-saito/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:kantas@hawaii.edu"><img src="https://img.shields.io/badge/Email-1f242c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-### 👁️ Upcoming Project
-*(Some Project)*
+### Selected Projects
+
+| Project | What it does | Focus / Recognition |
+| :--- | :--- | :--- |
+| **[KLEAR: Know Your District](https://kantasaito.com/klear/)** | Civic data platform & district explorer for Hawaiʻi's 76 legislative districts | **HAIC 2026 — 1st Place & People's Choice** |
+| **[b1k-serve](https://github.com/KantaS12/b1k-serve)** | BEHAVIOR-1K challenge policy server running Comet π₀.₅ VLA at 2× speed | Robotics · VLA Inference |
+| **[LeRobot Studio](https://kantasaito.com/lerobot/)** | Interactive robotics visualization and dataset exploration environment | Robotics · Manipulation |
+| **[Internal Waves in SWOT](https://kantasaito.com/swot/)** | Automated detection of internal ocean waves in SWOT satellite imagery | Computer Vision · Research |
+| **[FishTrack](https://kantasaito.com/fishtrack/)** | Multi-object fish detection, tracking, and motion forecasting | Computer Vision · Tracking |
+| **[CPB McCully Branch Study](https://kantasaito.com/cpb-mccully/)** | Geospatial branch deposit modeling & site ranking across Hawaiʻi | Applied ML · Data Science |
+| **[OW-DSA-Overlay](https://github.com/KantaS12/OW-DSA-Overlay)** | Transparent PyQt6 flashcard overlay for studying DSA during Overwatch queues | Python · Side Project |
 
 ---
 
-<details>
-<summary>📊 <b>Click to view my GitHub Stats</b></summary>
-<br/>
+### Core Stack
 
-![Kanta's GitHub stats](https://github-readme-stats.vercel.app/api?username=KantaS12&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KantaS12&layout=compact&theme=radical)
+Mostly **Python**, paired with the ML, vision, and compute tooling I use day to day:
 
-</details>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-1f242c?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/NumPy-163a5f?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Slurm-004A81?style=for-the-badge" alt="Slurm" />
+  <img src="https://img.shields.io/badge/Linux-1f242c?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
 ---
 
-### 📫 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanta-saito/)
+<sub>Full portfolio, research talks, and writeups at <a href="https://kantasaito.com">kantasaito.com</a> · Fluent in English &amp; Japanese.</sub>
