@@ -22,9 +22,11 @@ The table below highlights recent research, competition, and personal projects a
 | :--- | :--- | :--- |
 | [KLEAR](https://kantasaito.com/klear/) | Civic data platform and district explorer for all 76 Hawaiʻi legislative districts | HAIC 2026 1st Place and People's Choice |
 | [b1k-serve](https://github.com/KantaS12/b1k-serve) | BEHAVIOR-1K challenge policy server running Comet pi0.5 VLA at 2x speed | Robotics and VLA inference |
-| [LeRobot Studio](https://kantasaito.com/lerobot/) | Interactive robotics visualization and dataset exploration environment | Robotics and manipulation |
+| [LeRobot Studio](https://kantasaito.com/lerobot/) | Browser 3D workspace for exploring the SO-101 robot arm without hardware | Robotics and web 3D |
 | [Internal Waves in SWOT](https://kantasaito.com/swot/) | Automated detection of internal ocean waves in SWOT satellite imagery | Computer vision research |
-| [FishTrack](https://kantasaito.com/fishtrack/) | Multi-object fish detection, tracking, and motion forecasting pipeline | Computer vision and tracking |
+| [CDC Challenge 2026](https://kantasaito.com/cdc-challenge-2026/) | Fish detection, tracking, and motion forecasting in underwater video | 1st Place overall, team lead |
+| [FishTrack](https://kantasaito.com/fishtrack/) | Web visualization of fish filmed and tracked in the FishTrack23 dataset | Data visualization |
+| [BirdCLEF+ 2026](https://kantasaito.com/birdclef-2026/) | Solo entry identifying Pantanal wildlife in field recordings, with a short paper | Bioacoustics and model evaluation |
 | [CPB McCully Branch Study](https://kantasaito.com/cpb-mccully/) | Geospatial branch deposit modeling and site ranking across Hawaiʻi | Applied machine learning |
 | [OW-DSA-Overlay](https://github.com/KantaS12/OW-DSA-Overlay) | Transparent PyQt6 flashcard overlay for studying algorithms during Overwatch queues | Python side project |
 
